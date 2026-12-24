@@ -44,6 +44,9 @@
 .carte__tete {
     position: sticky;
     top: 0;
+    /* Au-dessus des touches du formulaire (et de la carte fantôme, à 1)
+       quand le contenu défile dessous */
+    z-index: 2;
     display: flex;
     flex: none;
     align-items: center;
